@@ -86,9 +86,9 @@
 
 .photo-preview img {
   border: 1px solid #cdd9e6;
-  height: 54px;
+  height: 64px;
   object-fit: cover;
-  width: 54px;
+  width: 64px;
 }
 
 .download-button {
@@ -226,21 +226,22 @@
 
 .front-brand-section {
   display: grid;
-  gap: 8px;
+  gap: 1px;
   justify-items: center;
   left: 572px;
   text-align: center;
-  top: 64px;
+  top: 84px;
   width: 150px;
 }
 
 .gsk-logo {
-  display: block;
-  height: 180px;
+  display: flex;
+  align-self: center;
+  height: 220px;
   object-fit: contain;
   object-position: center;
   transform: rotate(90deg);
-  width: 88px;
+  width: 100px;
 }
 
 .company-name {
@@ -271,9 +272,10 @@
 }
 
 .front-brand-section .employee-photo {
-  height: 108px;
-  margin-left: 18px;
-  width: 92px;
+  height: 132px;
+  margin-left: 0;
+  margin-top: -45px;
+  width: 112px;
 }
 
 .employee-photo img {
@@ -286,7 +288,7 @@
 .employee-details {
   font-size: 14px;
   font-weight: 800;
-  left: 260px;
+  left: 240px;
   line-height: 1.55;
   top: 72px;
   width: 280px;
@@ -298,6 +300,12 @@
   font-size: 13px;
   margin: 0 0 7px;
   text-transform: uppercase;
+}
+
+.photo-employee-name {
+  margin-left: 0;
+  text-align: center;
+  white-space: nowrap;
 }
 
 .employee-details p,
@@ -324,7 +332,7 @@
   font-size: 12px;
   font-weight: 900;
   gap: 2px;
-  left: 94px;
+  left: 124px;
   top: 150px;
   white-space: nowrap;
 }
@@ -337,7 +345,7 @@
   display: block;
   height: 58px;
   object-fit: contain;
-  transform: rotate(270deg);
+  transform: rotate(300deg);
   width: 88px;
 }
 

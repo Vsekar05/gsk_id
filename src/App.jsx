@@ -201,9 +201,9 @@ function App() {
           <div className="pdf-item front-brand-section">
             <LogoLockup />
             <div className="employee-photo">{photo && <img src={photo} alt="" />}</div>
+            <strong className="employee-name photo-employee-name">{form.name || 'EMPLOYEE NAME'}</strong>
           </div>
           <div className="pdf-item employee-details">
-            <strong className="employee-name">{form.name || 'EMPLOYEE NAME'}</strong>
             <p>
               <b>Emp. Code</b>
               <span>:</span>
@@ -226,8 +226,8 @@ function App() {
             </p>
           </div>
           <div className="pdf-item signature">
-            <strong>Authorised Signature</strong>
             <img className="signature-image" src={gskSignature} alt="Authorised signature" />
+            <strong>Authorised Signature</strong>
           </div>
         </section>
 
