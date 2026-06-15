@@ -1,0 +1,406 @@
+.app-shell {
+  display: grid;
+  grid-template-columns: minmax(320px, 560px) minmax(280px, 420px);
+  gap: 24px;
+  width: min(1120px, calc(100vw - 32px));
+  margin: 0 auto;
+  padding: 42px 0;
+}
+
+.form-card,
+.preview-card {
+  background: #ffffff;
+  border: 1px solid #dfe7f1;
+  border-radius: 24px;
+  box-shadow: 0 24px 70px rgba(15, 31, 49, 0.08);
+  padding: 28px;
+}
+
+.intro {
+  margin-bottom: 26px;
+}
+
+.eyebrow {
+  color: #0a72d8;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  margin: 0 0 8px;
+  text-transform: uppercase;
+}
+
+.intro h1 {
+  color: #102235;
+  font-size: clamp(32px, 4vw, 48px);
+  line-height: 1.02;
+  margin: 0 0 12px;
+}
+
+.intro p,
+.preview-card p {
+  color: #5d6b7a;
+  margin: 0;
+}
+
+.form-grid {
+  display: grid;
+  gap: 16px;
+}
+
+.form-grid label {
+  color: #22384d;
+  display: grid;
+  font-size: 14px;
+  font-weight: 800;
+  gap: 8px;
+  text-align: left;
+}
+
+.form-grid input {
+  background: #f8fbff;
+  border: 1px solid #cdd9e6;
+  border-radius: 12px;
+  color: #102235;
+  font: inherit;
+  padding: 13px 14px;
+}
+
+.form-grid input:focus {
+  border-color: #0a72d8;
+  box-shadow: 0 0 0 4px rgba(10, 114, 216, 0.12);
+  outline: none;
+}
+
+.photo-preview {
+  align-items: center;
+  background: #f2f8ff;
+  border-radius: 14px;
+  color: #183a58;
+  display: flex;
+  font-size: 14px;
+  font-weight: 800;
+  gap: 12px;
+  margin-top: 18px;
+  padding: 10px;
+}
+
+.photo-preview img {
+  border: 1px solid #cdd9e6;
+  height: 54px;
+  object-fit: cover;
+  width: 54px;
+}
+
+.download-button {
+  background: #0a72d8;
+  border: 0;
+  border-radius: 14px;
+  color: #ffffff;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 900;
+  margin-top: 22px;
+  padding: 15px 22px;
+  width: 100%;
+}
+
+.download-button:disabled {
+  cursor: wait;
+  opacity: 0.72;
+}
+
+.preview-card {
+  align-self: start;
+  grid-column: 1 / -1;
+  overflow: hidden;
+}
+
+.preview-card h2 {
+  color: #102235;
+  font-size: 26px;
+  margin: 0 0 10px;
+}
+
+.mini-pages {
+  display: grid;
+  gap: 14px;
+  margin-top: 22px;
+}
+
+.mini-page {
+  align-items: center;
+  aspect-ratio: 297 / 210;
+  background:
+    linear-gradient(90deg, transparent 18px, #d8e2ec 18px 19px, transparent 19px),
+    linear-gradient(#ffffff, #ffffff);
+  border: 1px solid #d8e2ec;
+  border-radius: 10px;
+  color: #748496;
+  display: flex;
+  justify-content: center;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.pdf-stage {
+  display: grid;
+  gap: 24px;
+  margin-top: 22px;
+  overflow: auto;
+  padding: 2px;
+  position: static;
+}
+
+.pdf-page {
+  background: #ffffff;
+  color: #000000;
+  font-family: Arial, Helvetica, sans-serif;
+  height: 794px;
+  overflow: hidden;
+  position: relative;
+  width: 1123px;
+}
+
+.crop {
+  height: 30px;
+  position: absolute;
+  width: 30px;
+}
+
+.crop::before,
+.crop::after {
+  background: #151515;
+  content: '';
+  position: absolute;
+}
+
+.crop::before {
+  height: 1px;
+  left: 0;
+  top: 14px;
+  width: 30px;
+}
+
+.crop::after {
+  height: 30px;
+  left: 14px;
+  top: 0;
+  width: 1px;
+}
+
+.crop-top-left {
+  left: 16px;
+  top: 0;
+}
+
+.crop-top-right {
+  right: 22px;
+  top: 0;
+}
+
+.crop-mid-left {
+  left: 16px;
+  top: 293px;
+}
+
+.crop-mid-right {
+  right: 22px;
+  top: 293px;
+}
+
+.crop-center {
+  left: 590px;
+  top: 293px;
+}
+
+.pdf-item {
+  position: absolute;
+  transform: rotate(90deg);
+  transform-origin: top left;
+}
+
+.page-one-logo {
+  left: 45px;
+  top: 32px;
+}
+
+.front-brand-section {
+  display: grid;
+  gap: 8px;
+  justify-items: center;
+  left: 572px;
+  text-align: center;
+  top: 64px;
+  width: 150px;
+}
+
+.gsk-logo {
+  display: block;
+  height: 180px;
+  object-fit: contain;
+  object-position: center;
+  transform: rotate(90deg);
+  width: 88px;
+}
+
+.company-name {
+  color: #006ee6;
+  font-size: 20px;
+  font-weight: 900;
+  left: 100px;
+  line-height: 1;
+  top: 32px;
+  white-space: nowrap;
+}
+
+.front-brand-section .company-name {
+  color: #006ee6;
+  font-size: 14px;
+  font-weight: 900;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.employee-photo {
+  border: 2px solid #c9d0d8;
+  height: 159px;
+  left: 135px;
+  overflow: hidden;
+  top: 79px;
+  width: 135px;
+}
+
+.front-brand-section .employee-photo {
+  height: 108px;
+  margin-left: 18px;
+  width: 92px;
+}
+
+.employee-photo img {
+  display: block;
+  height: 100%;
+  object-fit: cover;
+  width: 100%;
+}
+
+.employee-details {
+  font-size: 14px;
+  font-weight: 800;
+  left: 260px;
+  line-height: 1.55;
+  top: 72px;
+  width: 280px;
+}
+
+.employee-name {
+  color: #004be0;
+  display: block;
+  font-size: 13px;
+  margin: 0 0 7px;
+  text-transform: uppercase;
+}
+
+.employee-details p,
+.back-details p {
+  align-items: baseline;
+  display: grid;
+  margin: 0 0 4px;
+  white-space: nowrap;
+}
+
+.employee-details p {
+  grid-template-columns: 112px 10px max-content;
+}
+
+.employee-details b,
+.back-details b {
+  font-weight: 900;
+}
+
+.signature {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  font-size: 12px;
+  font-weight: 900;
+  gap: 2px;
+  left: 94px;
+  top: 150px;
+  white-space: nowrap;
+}
+
+.signature strong {
+  white-space: nowrap;
+}
+
+.signature-image {
+  display: block;
+  height: 58px;
+  object-fit: contain;
+  transform: rotate(270deg);
+  width: 88px;
+}
+
+.back-details {
+  font-size: 14px;
+  font-weight: 800;
+  left: 1040px;
+  line-height: 1.45;
+  top: 24px;
+  transform: rotate(90deg);
+  transform-origin: top left;
+  width: 250px;
+}
+
+.back-details p {
+  grid-template-columns: 150px 14px 1fr;
+}
+
+.office-section {
+  display: grid;
+  gap: 3px;
+  left: 840px;
+  text-align: center;
+  top: 42px;
+  transform: rotate(90deg);
+  transform-origin: top left;
+  width: 240px;
+}
+
+.office-heading {
+  font-size: 13px;
+  font-weight: 900;
+  white-space: nowrap;
+}
+
+.office-block {
+  display: block;
+  font-size: 13px;
+  font-weight: 900;
+  line-height: 1.25;
+  white-space: nowrap;
+}
+
+.office-block span {
+  display: block;
+}
+
+.contact-block {
+  display: grid;
+  font-size: 13px;
+  font-weight: 800;
+  gap: 3px;
+  left: 675px;
+  text-align: center;
+  top: 42px;
+  transform: rotate(90deg);
+  transform-origin: top left;
+  white-space: nowrap;
+  width: 240px;
+}
+
+@media (max-width: 900px) {
+  .app-shell {
+    grid-template-columns: 1fr;
+  }
+}
